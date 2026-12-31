@@ -337,32 +337,18 @@ Your support and feedback are appreciated!
 
 NeuraAI features a modern, interactive, and user-friendly interface built with Streamlit. The interface allows users to upload PDF documents, interact with the AI assistant, ask questions, and explore relevant information retrieved from their knowledge base.
 
-### 1. Home Dashboard
+### Home Dashboard
+![Home Dashboard](home-dashboard.png.png)
 
-<!-- Replace with your screenshot -->
-![NeuraAI Home Dashboard](assets/home-dashboard.png)
+### PDF Upload
+![PDF Upload](pdf-upload.png.png)
 
-### 2. PDF Document Upload
+### AI Chat Interface
+![AI Chat](ai-chat.png.png)
 
-Upload multiple PDF documents and create a searchable knowledge base.
+### Retrieved Sources
+![Retrieved Sources](retrieved-sources.png.png)
 
-<!-- Replace with your screenshot -->
-![PDF Upload Interface](assets/pdf-upload.png)
-
-
-### 3. AI Chat Interface
-
-Ask questions about uploaded documents and receive intelligent, context-aware responses.
-
-<!-- Replace with your screenshot -->
-![AI Chat Interface](assets/ai-chat.png)
-
-### 4. Retrieved Sources
-
-Explore the relevant document content retrieved by the RAG pipeline to understand the information supporting the generated answers.
-
-<!-- Replace with your screenshot -->
-![Retrieved Sources](assets/retrieved-sources.png)
 
 ---
 
